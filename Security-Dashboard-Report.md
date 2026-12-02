@@ -1,4 +1,4 @@
-# Task 5: Security Monitoring Dashboard Using Elastic
+# Security Monitoring Dashboard Using Elastic
 
 ## 1. Introduction
 
