@@ -45,7 +45,7 @@ Project screenshots are available in the `screenshots/` folder.
 
 ## Project Report
 
-For detailed documentation, see [Task-5-Security-Dashboard-Report.md](Task-5-Security-Dashboard-Report.md).
+For detailed documentation, see [Security-Dashboard-Report.md](Security-Dashboard-Report.md).
 
 ## Conclusion
 
